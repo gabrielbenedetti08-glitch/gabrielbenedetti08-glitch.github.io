@@ -46,10 +46,15 @@
 .lk-pg{container-type:inline-size}
 .lk-pg{display:flex;flex-direction:column}.lk-col{flex:1 0 auto;width:100%;box-sizing:border-box}
 @container (min-width:720px){
-  .lk-col{flex:1 0 auto;max-width:var(--lk-larg,480px);margin:40px auto;padding:48px 26px 34px;border-radius:34px; /* 04/12 (dele: "faz descer até embaixo" / "não até embaixo tudo"): o cartão estica até perto do pé, com a mesma folga de cima */background:rgba(0,0,0,var(--lk-cart,.28));backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
+  .lk-col{flex:1 0 auto;max-width:var(--lk-larg,480px);margin:32px auto;padding:48px 26px 34px;border-radius:34px; /* 04/12 (dele: "faz descer até embaixo" / "não até embaixo tudo"): o cartão estica até perto do pé, com a mesma folga de cima */background:rgba(0,0,0,var(--lk-cart,.28));backdrop-filter:blur(18px);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 0 0 1px rgba(255,255,255,.08)}
   .lk-t-amarelo .lk-col,.lk-t-claro .lk-col{background:rgba(255,255,255,.35);box-shadow:0 30px 80px rgba(0,0,0,.18),inset 0 0 0 1px rgba(0,0,0,.06)}
-  .lk-bt{min-height:60px;font-size:16px;grid-template-columns:48px 1fr 48px}.lk-th{width:48px;height:48px}
-  .lk-av{width:100px;height:100px}
+  /* 04/12 (dele: "no computador fica pequeno"): nada de encolher no computador — mesmo tamanho do celular, um pouco maior */
+  .lk-col{padding:42px 32px 26px}.lk-rod{padding-top:30px}
+  .lk-av{width:124px;height:124px;margin-bottom:18px}
+  .lk-nome{font-size:31px}.lk-bio{font-size:16.5px}
+  .lk-redes{gap:24px;margin:20px 0 8px}.lk-ic svg{width:32px;height:32px}
+  .lk-lista{gap:15px;margin-top:28px}
+  .lk-bt{min-height:72px;font-size:18px;grid-template-columns:60px 1fr 60px}.lk-th{width:60px;height:60px}
   .lk-semcartao .lk-col{background:none!important;box-shadow:none!important;backdrop-filter:none;border-radius:0}
 }
 .lk-ext{height:21px;vertical-align:-6px;margin-left:2px}
